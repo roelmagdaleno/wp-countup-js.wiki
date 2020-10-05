@@ -21,21 +21,6 @@ The second way. To use this format you need to check the **_Use the end number i
 [countup start="the-start-number" decimals="your-value" duration="your-value"]the-end-number[/countup]
 ```
 
-The shortcode accepts the next arguments:
-
-- decimals - Puts the desired decimals into your counter.
-- delay - Set a delay in milliseconds to start the counter.
-- duration - The counter duration represented by a number (seconds).
-- easing - Easing the counter.
-- end - A number to end (arrive) the counter.
-- grouping - Groups the content into sections (eg. 1,000 vs 1000).
-- prefix - A text as counter prefix.
-- reset - Reset the counter after view.
-- scroll - If true, start the counter when the user visualize it.
-- separator - You can use a separator (default is comma).
-- start - A number to start the counter.
-- suffix - A text as counter suffix.
-
 ### Example
 
 You can use the shortcode in two ways, as mentioned before. If you are using the first way:
@@ -50,6 +35,23 @@ If you are using the second way (remember to check the **_Use the end number ins
 ```
 
 Copy and paste any example in one of your posts and test.
+
+## Available Attributes
+
+The shortcode and Gutenberg block accepts the next arguments:
+
+- decimals - Puts the desired decimals into your counter.
+- delay - Set a delay in milliseconds to start the counter.
+- duration - The counter duration represented by a number (seconds).
+- easing - Easing the counter.
+- end - A number to end (arrive) the counter.
+- grouping - Groups the content into sections (eg. 1,000 vs 1000).
+- prefix - A text as counter prefix.
+- reset - Reset the counter after view.
+- scroll - If true, start the counter when the user visualize it.
+- separator - You can use a separator (default is comma).
+- start - A number to start the counter.
+- suffix - A text as counter suffix.
 
 ## Settings
 
